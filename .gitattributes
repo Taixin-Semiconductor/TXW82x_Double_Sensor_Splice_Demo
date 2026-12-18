@@ -1,0 +1,11 @@
+# Keep SDK text portable and preserve the supplied project and Windows scripts.
+* text=auto eol=lf
+*.cdkproj -text
+*.xml -text
+*.bat -text
+*.cmd -text
+*.ps1 -text
+*.psm1 -text
+*.psd1 -text
+*.vbs -text
+*.wsf -text

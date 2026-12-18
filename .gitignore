@@ -1,0 +1,26 @@
+# Local CDK workspace, indexes and generated makefiles
+/project/txw82xApp/.cache/
+/project/txw82xApp/.cdk/
+/project/txw82xApp/txw82xApp.cdkws
+/project/txw82xApp/cdkws.mk
+/project/txw82xApp/txw82xApp.mk
+/project/txw82xApp/txw82xApp.modify.bat
+
+# CDK compiler and linker output
+/project/txw82xApp/Obj/
+/project/txw82xApp/Lst/
+/project/txw82xApp/tmp/
+/project/txw82xApp/bakup/
+
+# BuildBIN.sh and firmware packaging
+/project/txw82xApp/project.elf
+/project/txw82xApp/project.map
+/project/txw82xApp/project.hex
+/project/txw82xApp/txw82x[Aa]pp*.bin
+/project/txw82xApp/param.bin
+/project/txw82xApp/loader.bin
+/project/txw82xApp/code512.bin
+/project/txw82xApp/program.bin
+/project/txw82xApp/project_merge.bin
+/project/txw82xApp/APP.bin
+/project/txw82xApp/APP_PSRAM.bin

@@ -1,0 +1,6 @@
+*.o
+libmbed*
+*.sln
+*.vcxproj
+
+# The CDK project compiles the supplied generated C sources directly.
